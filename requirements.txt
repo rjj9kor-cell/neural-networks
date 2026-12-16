@@ -2,3 +2,9 @@ streamlit
 matplotlib
 scikit-learn
 tensorflow
+torch
+torchvision
+numpy
+plotly 
+opencv-python 
+streamlit-drawable-canvas
